@@ -1,0 +1,12 @@
+# Maven build files
+target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
