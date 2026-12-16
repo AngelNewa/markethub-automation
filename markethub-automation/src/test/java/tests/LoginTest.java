@@ -33,9 +33,11 @@ public class LoginTest {
         
         loginPage.clickLogin();
 
-//        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+      WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
-//        wait.until(ExpectedConditions.urlContains("dashboard"));
+      wait.until(ExpectedConditions.urlContains("dashboard"));
+
+//        Thread.sleep(3000);
 
         System.out.println("Current URL: " + driver.getCurrentUrl());
     }
