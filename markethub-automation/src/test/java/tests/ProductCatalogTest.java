@@ -51,7 +51,7 @@ public class ProductCatalogTest {
     }
 
     @AfterMethod
-    public void tearDown() {
+    public void Shutdown() {
         driver.quit();
     }
 }
